@@ -6,7 +6,7 @@ A web app that finds the **cheapest PC game deals** across Steam, Epic, GOG and 
 
 | | |
 |---|---|
-| 🎥 Demo video (≤ 2 min) | `ADD_VIDEO_LINK` |
+| 🎥 Demo video (≤ 2 min) | `https://youtu.be/HpCi8KsjxbI` |
 | 🌐 Load balancer URL | http://18.170.221.244 |
 | Web01 / Web02 | http://18.132.43.17 / http://35.178.171.98 |
 | Login / API keys needed | **None.** No accounts and no API key (see [Security](#security)) |
